@@ -22,7 +22,7 @@
 
 ## 🎯 Focus Areas · 我在做什么
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="33%">
       <h3>🤖 Automation First</h3>
