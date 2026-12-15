@@ -56,6 +56,18 @@
 
 </div>
 
+## 🐍 Contribution Snake · 贡献图小蛇
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tasukimini/Tasukimini/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tasukimini/Tasukimini/output/snake.svg"/>
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Tasukimini/Tasukimini/output/snake.svg"/>
+</picture>
+
+</div>
+
 ## 🗺️ 2026 Roadmap · 路线图
 
 以下项目正在筹备中，敬请期待：
