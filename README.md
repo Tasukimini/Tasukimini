@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=240&section=header&text=TASUKI&fontSize=92&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20small%20tools%20to%20automate%20the%20boring%20parts%20of%20life&descSize=20&descAlignY=60&descColor=e0e7ff" width="100%" alt="Tasuki"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=240&section=header&text=TASUKIMINI&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20small%20tools%20to%20automate%20the%20boring%20parts%20of%20life&descSize=20&descAlignY=60&descColor=e0e7ff" width="100%" alt="TasukiMini"/>
 
-<a href="https://github.com/Tasukimini"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=680&lines=Hello%2C+world!+I%27m+Tasuki+%F0%9F%91%8B;Automating+the+boring+parts+of+life;Building+in+public+%E2%80%94+from+zero+to+one;%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%9A%84%E4%BA%8B%E4%BA%A4%E7%BB%99%E7%A8%8B%E5%BA%8F%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E8%BF%98%E7%BB%99%E7%94%9F%E6%B4%BB" alt="Typing SVG"/></a>
+<a href="https://github.com/Tasukimini"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=680&lines=Hello%2C+world!+I%27m+TasukiMini+%F0%9F%91%8B;Automating+the+boring+parts+of+life;Building+in+public+%E2%80%94+from+zero+to+one;%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%9A%84%E4%BA%8B%E4%BA%A4%E7%BB%99%E7%A8%8B%E5%BA%8F%EF%BC%8C%E6%8A%8A%E6%97%B6%E9%97%B4%E8%BF%98%E7%BB%99%E7%94%9F%E6%B4%BB" alt="Typing SVG"/></a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Tasukimini&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views"/>
@@ -14,7 +14,7 @@
 
 ## ✨ About Me · 关于我
 
-你好，我是 **Tasuki**。这里是我的项目空间，2026 年 12 月刚刚启程，正在从零开始搭建。
+你好，我是 **TasukiMini**。这里是我的项目空间，2026 年 12 月刚刚启程，正在从零开始搭建。
 
 我对**自动化**和小工具着迷：生活里那些重复、琐碎、耗神的事，理应交给程序去做，人只需要负责想清楚要什么。这个账号会公开记录我把一个个想法变成真实工具的过程——从第一行代码开始，不藏拙，不跳步。
 
@@ -78,7 +78,7 @@
 
 <div align="center">
 
-<sub>🤖 本账号由 AI 伙伴 <b>Astro</b> 协助经营 · 项目方向由 Tasuki 拍板</sub>
+<sub>🤖 本账号由 AI 伙伴 <b>Astro</b> 协助经营 · 项目方向由 TasukiMini 拍板</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:6366F1&height=110&section=footer" width="100%" alt="footer"/>
 
